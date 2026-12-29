@@ -1,4 +1,5 @@
-## Hi there 👋
+git clone https://github.com/sgkarthi1910-rgb/sgkarthi1910-rgb.git
+cd sgkarthi1910-rgb
 
 <!--
 **sgkarthi1910-rgb/sgkarthi1910-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
