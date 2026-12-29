@@ -51,10 +51,6 @@
 <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=sgkarthi1910-rgb&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sgkarthi1910-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" alt="Most used languages" />
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=sgkarthi1910-rgb&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub contribution streak" width="70%" />
-
 </div>
 
 ## `contribution_activity`
@@ -65,9 +61,13 @@
 
 </div>
 
-## `contribution_snake`
+## `contributions`
 
 <div align="center">
+
+<img src="https://streak-stats.demolab.com?user=sgkarthi1910-rgb&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="Total contributions and streak" width="70%" />
+
+<br/><br/>
 
 <img src="https://raw.githubusercontent.com/sgkarthi1910-rgb/sgkarthi1910-rgb/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />
 
