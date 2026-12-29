@@ -48,8 +48,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sgkarthi1910-rgb&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sgkarthi1910-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=sgkarthi1910-rgb&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sgkarthi1910-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" alt="Most used languages" />
 
 <br/>
 
